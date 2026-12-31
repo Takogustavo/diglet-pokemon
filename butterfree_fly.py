@@ -31,6 +31,7 @@
 #     - Licensed Worker sponsors only
 #     - Care jobs tracked internally
 #     - Care-home jobs counted separately
+#     - Higher Skilled occupations only (inferred from job title)
 #
 # =========================================================
 
@@ -86,6 +87,128 @@ SPONSOR_CSV_FILE = "uk_sponsor_list.csv"
 
 SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
+
+
+# =========================================================
+# HIGHER SKILLED OCCUPATION FILTER
+# Job ads carry no SOC code, so it is inferred from the title.
+# Unmatched titles are dropped. Check skill_review.csv.
+# =========================================================
+
+SOC_PAGE = (
+    "https://www.gov.uk/government/publications/"
+    "skilled-worker-visa-eligible-occupations/"
+    "skilled-worker-visa-eligible-occupations-and-codes"
+)
+
+REVIEW_FILE = "skill_review.csv"
+
+# Titles dropped before any rule is tried (medium skilled, ineligible or junior support)
+EXCLUDE = re.compile(
+    r"\b(assistant|apprentice(ship)?|intern(ship)?|trainee|student|technician|"
+    r"co-?ordinator|administrator|secretary|receptionist|"
+    r"carer|care worker|support worker|"
+    r"(nursing|nurse) associate|(dental|veterinary|nursery) nurse|"
+    r"recruiter|recruitment|talent acquisition|"
+    r"home manager|deputy manager|registered manager)\b",
+    re.IGNORECASE,
+)
+
+TECH = (
+    r"(software|back[- ]?end|front[- ]?end|full[- ]?stack|mobile|ios|android|"
+    r"web|platform|machine learning|ml|ai)"
+)
+
+# (title pattern, SOC 2020 code). First match wins, so specific rules come first.
+RULES = [
+    # Health and social care
+    (r"\bmental health nurse\b|\brmn\b", "2235"),
+    (r"\b(paediatric|neonatal|school|children'?s) nurse\b", "2236"),
+    (r"\bnurse\b|\brgn\b", "2237"),
+    (r"\bphysiotherapist\b", "2221"),
+    (r"\boccupational therapist\b", "2222"),
+    (r"\bspeech (and|&) language therapist\b|\bspeech therapist\b", "2223"),
+    (r"\bclinical psychologist\b", "2225"),
+    (r"\bpsychologist\b", "2226"),
+    (r"\bpharmacist\b", "2251"),
+    (r"\bparamedic\b", "2255"),
+    (r"\bdieti(t|c)ian\b", "2259"),
+    (r"\bsocial worker\b", "2461"),
+    # Technology and data
+    (r"\b(cyber ?security|information security|security engineer)", "2135"),
+    (r"\bdev ?ops\b|\bsite reliability\b", "2139"),
+    (r"\b(data engineer|data architect|solutions? architect|systems architect)\b", "2133"),
+    (r"\b(data scientist|statistician|actuar(y|ial)|economist)\b", "2433"),
+    (r"\b(qa|test) engineer\b|\bengineer in test\b", "2136"),
+    (r"\bnetwork engineer\b", "2137"),
+    (r"\b(ux|ui|product|web) designer\b|\bux researcher\b", "2141"),
+    (r"\b(engineering|software development|it) manager\b", "2132"),
+    (rf"\b{TECH}\b.*\b(engineer|developer)\b", "2134"),
+    (rf"\b(engineer|developer)\b.*\b{TECH}\b", "2134"),
+    # Business, finance and legal
+    (r"\b(solicitor|lawyer|legal counsel|general counsel)\b", "2412"),
+    (r"\bparalegal\b", "2419"),
+    (r"\b(accountant|auditor)\b", "2421"),
+    (r"\b(financial|investment|credit) analyst\b|\bfinancial adviser\b", "2422"),
+    (r"\btax (manager|adviser|advisor|specialist|analyst)\b", "2423"),
+    (r"\b(business analyst|management consultant|risk analyst)\b", "2431"),
+    (r"\b(compliance|regulatory|quality assurance) (manager|officer|specialist|lead)\b", "2482"),
+    (r"\bproduct marketing manager\b|\b(marketing|commercial) manager\b", "2432"),
+    (r"\bproduct manager\b", "2132"),
+    (r"\b(it|technical) (project|programme) manager\b", "2131"),
+    (r"\b(project|programme|risk) manager\b", "2440"),
+    (r"\b(account manager|business development manager|brand manager)\b", "3556"),
+    (r"\bfinance (manager|director)\b", "1131"),
+    (r"\b(hr|human resources) (manager|director)\b", "1136"),
+    # Media and education
+    (r"\b(journalist|reporter)\b", "2492"),
+    (r"\beditor\b", "2491"),
+    (r"\b(press officer|communications manager|social media manager)\b", "2493"),
+    (r"\bteacher\b", "2319"),
+]
+
+
+def load_statuses(session):
+    """Return {occupation code: status} from the GOV.UK table."""
+    response = session.get(SOC_PAGE, timeout=30)
+    response.raise_for_status()
+    statuses = {}
+    for row in BeautifulSoup(response.text, "html.parser").find_all("tr"):
+        cells = [c.get_text(" ", strip=True) for c in row.find_all(["td", "th"])]
+        if len(cells) >= 4 and re.fullmatch(r"\d{4}", cells[0]):
+            statuses[cells[0]] = cells[3]
+    if len(statuses) < 300:
+        raise RuntimeError(
+            f"Only {len(statuses)} occupation codes read; GOV.UK layout may have changed."
+        )
+    return statuses
+
+
+def classify(title, statuses):
+    """Return (keep, soc_code, reason) for one job title."""
+    title = str(title)
+    if EXCLUDE.search(title):
+        return False, "", "excluded title"
+    for pattern, code in RULES:
+        if re.search(pattern, title, re.IGNORECASE):
+            status = statuses.get(code, "not listed")
+            return status.strip().lower() == "higher skilled", code, status
+    return False, "", "unmatched title"
+
+
+def keep_higher_skilled(jobs_df, session):
+    statuses = load_statuses(session)
+    results = [classify(t, statuses) for t in jobs_df["job_title"]]
+
+    review = jobs_df[["company", "job_title", "job_url"]].copy()
+    review["kept"] = [r[0] for r in results]
+    review["soc_code"] = [r[1] for r in results]
+    review["reason"] = [r[2] for r in results]
+    review.to_csv(REVIEW_FILE, index=False, encoding="utf-8-sig")
+
+    mask = pd.Series([r[0] for r in results], index=jobs_df.index, dtype=bool)
+    print(f"\nHigher skilled filter: kept {int(mask.sum()):,} of {len(mask):,} jobs")
+    return jobs_df[mask].copy()
 
 
 # =========================================================
@@ -3414,6 +3537,13 @@ jobs_df = jobs_df.drop_duplicates(
         "job_url",
     ]
 ).copy()
+
+
+# =========================================================
+# STEP 28B — KEEP HIGHER SKILLED JOBS ONLY
+# =========================================================
+
+jobs_df = keep_higher_skilled(jobs_df, SESSION)
 
 
 # =========================================================
