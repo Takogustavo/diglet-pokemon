@@ -1,14 +1,16 @@
 ﻿company,job_title,location,job_url,source,visa_sponsorship_possible,scraped_date
-Care UK,Bank Registered Nurse,UK,https://apply.careuk.com/vacancies/8101/apply/,Care UK,True,2026-12-31
 Care UK,Bank Registered Nurse,UK,https://apply.careuk.com/vacancies/5397/apply/,Care UK,True,2026-12-31
+Care UK,Bank Registered Nurse,UK,https://apply.careuk.com/vacancies/8101/apply/,Care UK,True,2026-12-31
 Care UK,Bank Registered Nurse,UK,https://apply.careuk.com/vacancies/6630/apply/,Care UK,True,2026-12-31
 Care UK,Registered General Nurse,UK,https://apply.careuk.com/vacancies/426/apply/,Care UK,True,2026-12-31
-Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/428/apply/,Care UK,True,2026-12-31
 Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/7780/apply/,Care UK,True,2026-12-31
+Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/432/apply/,Care UK,True,2026-12-31
+Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/428/apply/,Care UK,True,2026-12-31
 Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/8578/apply/,Care UK,True,2026-12-31
 Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/430/apply/,Care UK,True,2026-12-31
-Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/432/apply/,Care UK,True,2026-12-31
 Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/395/apply/,Care UK,True,2026-12-31
+HC-One,Registered Nurse,Glasgow All Locations is a required field Home/Department: The Village,https://apply.hc-one.co.uk/75137/registered-nurse.html,HC-One,True,2026-12-31
+HC-One,Registered Nurse,Glasgow All Locations is a required field Home/Department: Greenfield Park,https://apply.hc-one.co.uk/75134/registered-nurse.html,HC-One,True,2026-12-31
 Affirm,Senior Product Manager,Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8240896003,Greenhouse,True,2026-12-31
 Affirm,Senior Product Manager,Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8020318003,Greenhouse,True,2026-12-31
 Affirm,"Senior Software Engineer, Backend (Identity International)",Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8229177003,Greenhouse,True,2026-12-31
@@ -18,22 +20,22 @@ Affirm,"Software Engineer II, Backend",Remote UK,https://job-boards.greenhouse.i
 Affirm,"Software Engineer II, Full stack (Open Banking)",Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8197543003,Greenhouse,True,2026-12-31
 Affirm,Staff Machine Learning Engineer (Credit International ML),Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8231491003,Greenhouse,True,2026-12-31
 Affirm,"Staff Software Engineer, Backend (Identity International)",Remote UK,https://job-boards.greenhouse.io/affirm/jobs/7979134003,Greenhouse,True,2026-12-31
-Monzo,Backend Engineer III,"Cardiff, London or Remote (UK)",https://job-boards.greenhouse.io/monzo/jobs/6635595,Greenhouse,True,2026-12-31
+Monzo,Backend Engineer III,UK,https://job-boards.greenhouse.io/monzo/jobs/6635595,Greenhouse,True,2026-12-31
 Monzo,"Credit Analyst, Business Borrowing",London; Remote (UK),https://job-boards.greenhouse.io/monzo/jobs/8098919,Greenhouse,True,2026-12-31
-Monzo,Engineering Manager,"Cardiff, London or Remote (UK)",https://job-boards.greenhouse.io/monzo/jobs/5018066,Greenhouse,True,2026-12-31
-Monzo,Lead Data Scientist,"Cardiff, London or Remote (UK)",https://job-boards.greenhouse.io/monzo/jobs/6369658,Greenhouse,True,2026-12-31
-Monzo,"Lead Product Designer, Growth","Cardiff, London or Remote (UK)",https://job-boards.greenhouse.io/monzo/jobs/8185694,Greenhouse,True,2026-12-31
-Monzo,Senior Backend Engineer,"Cardiff, London or Remote (UK)",https://job-boards.greenhouse.io/monzo/jobs/8392368,Greenhouse,True,2026-12-31
+Monzo,Engineering Manager,UK,https://job-boards.greenhouse.io/monzo/jobs/5018066,Greenhouse,True,2026-12-31
+Monzo,Lead Data Scientist,UK,https://job-boards.greenhouse.io/monzo/jobs/6369658,Greenhouse,True,2026-12-31
+Monzo,"Lead Product Designer, Growth",UK,https://job-boards.greenhouse.io/monzo/jobs/8185694,Greenhouse,True,2026-12-31
+Monzo,Senior Backend Engineer,UK,https://job-boards.greenhouse.io/monzo/jobs/8392368,Greenhouse,True,2026-12-31
 Monzo,"Senior Credit Analyst, Credit Decisioning Platform",London; Remote (UK),https://job-boards.greenhouse.io/monzo/jobs/8472795,Greenhouse,True,2026-12-31
 Monzo,"Senior Credit Analyst, Flex",London; Remote (UK),https://job-boards.greenhouse.io/monzo/jobs/8098960,Greenhouse,True,2026-12-31
-Monzo,Senior Data Scientist,"Cardiff, London or Remote (UK)",https://job-boards.greenhouse.io/monzo/jobs/6180814,Greenhouse,True,2026-12-31
-Monzo,Senior Engineering Manager,"Cardiff, London or Remote (UK)",https://job-boards.greenhouse.io/monzo/jobs/6394676,Greenhouse,True,2026-12-31
-Monzo,Senior Product Marketing Manager,"Cardiff, London or Remote (UK)",https://job-boards.greenhouse.io/monzo/jobs/7861991,Greenhouse,True,2026-12-31
-Monzo,"Senior Product Marketing Manager, Business Banking","Cardiff, London or Remote (UK)",https://job-boards.greenhouse.io/monzo/jobs/8121253,Greenhouse,True,2026-12-31
-Monzo,Senior Staff Backend Engineer,"Cardiff, London or Remote (UK)",https://job-boards.greenhouse.io/monzo/jobs/6036797,Greenhouse,True,2026-12-31
+Monzo,Senior Data Scientist,UK,https://job-boards.greenhouse.io/monzo/jobs/6180814,Greenhouse,True,2026-12-31
+Monzo,Senior Engineering Manager,UK,https://job-boards.greenhouse.io/monzo/jobs/6394676,Greenhouse,True,2026-12-31
+Monzo,Senior Product Marketing Manager,UK,https://job-boards.greenhouse.io/monzo/jobs/7861991,Greenhouse,True,2026-12-31
+Monzo,"Senior Product Marketing Manager, Business Banking",UK,https://job-boards.greenhouse.io/monzo/jobs/8121253,Greenhouse,True,2026-12-31
+Monzo,Senior Staff Backend Engineer,UK,https://job-boards.greenhouse.io/monzo/jobs/6036797,Greenhouse,True,2026-12-31
 Monzo,Senior Third Party Risk Manager,London; Remote (UK),https://job-boards.greenhouse.io/monzo/jobs/8195253,Greenhouse,True,2026-12-31
 Monzo,Staff Backend Engineer,London,https://job-boards.greenhouse.io/monzo/jobs/8392560,Greenhouse,True,2026-12-31
-Monzo,Staff Data Scientist,"Barcelona; Cardiff, London or Remote (UK); London",https://job-boards.greenhouse.io/monzo/jobs/8232732,Greenhouse,True,2026-12-31
+Monzo,Staff Data Scientist,Barcelona; London; UK,https://job-boards.greenhouse.io/monzo/jobs/8232732,Greenhouse,True,2026-12-31
 Stripe,"Android Engineer, Identity","Seattle, WA; San Francisco, CA; New York City, NY",https://stripe.com/jobs/search?gh_jid=8311069,Greenhouse,True,2026-12-31
 Stripe,"Backend/API Engineer, Money as a Service (Product)",United Kingdom,https://stripe.com/jobs/search?gh_jid=7369543,Greenhouse,True,2026-12-31
 Stripe,"Engineering Manager, Self Serve Direct Onboarding","New York City, San Francisco, Seattle",https://stripe.com/jobs/search?gh_jid=8238489,Greenhouse,True,2026-12-31
