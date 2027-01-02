@@ -1,181 +1,178 @@
 ﻿company,job_title,location,job_url,source,visa_sponsorship_possible,scraped_date
-Care UK,Bank Registered Nurse,UK,https://apply.careuk.com/vacancies/8101/apply/,Care UK,True,2027-01-01
-Care UK,Bank Registered Nurse,UK,https://apply.careuk.com/vacancies/5397/apply/,Care UK,True,2027-01-01
-Care UK,Bank Registered Nurse,UK,https://apply.careuk.com/vacancies/6630/apply/,Care UK,True,2027-01-01
-Care UK,Registered General Nurse,UK,https://apply.careuk.com/vacancies/426/apply/,Care UK,True,2027-01-01
-Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/428/apply/,Care UK,True,2027-01-01
-Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/8578/apply/,Care UK,True,2027-01-01
-Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/430/apply/,Care UK,True,2027-01-01
-Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/7780/apply/,Care UK,True,2027-01-01
-Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/432/apply/,Care UK,True,2027-01-01
-HC-One,Registered Nurse,Glasgow All Locations is a required field Home/Department: The Village,https://apply.hc-one.co.uk/75137/registered-nurse.html,HC-One,True,2027-01-01
-HC-One,Registered Nurse,Glasgow All Locations is a required field Home/Department: Greenfield Park,https://apply.hc-one.co.uk/75134/registered-nurse.html,HC-One,True,2027-01-01
-Affirm,Senior Product Manager,Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8240896003,Greenhouse,True,2027-01-01
-Affirm,Senior Product Manager,Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8020318003,Greenhouse,True,2027-01-01
-Affirm,"Senior Software Engineer, Backend (Identity International)",Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8229177003,Greenhouse,True,2027-01-01
-Affirm,"Senior Software Engineer, Backend (International Payments)",Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8201467003,Greenhouse,True,2027-01-01
-Affirm,"Senior Software Engineer, Fullstack (International Accelerator)",Remote UK,https://job-boards.greenhouse.io/affirm/jobs/7827039003,Greenhouse,True,2027-01-01
-Affirm,"Software Engineer II, Backend",Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8201566003,Greenhouse,True,2027-01-01
-Affirm,"Software Engineer II, Full stack (Open Banking)",Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8197543003,Greenhouse,True,2027-01-01
-Affirm,Staff Machine Learning Engineer (Credit International ML),Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8231491003,Greenhouse,True,2027-01-01
-Affirm,"Staff Software Engineer, Backend (Identity International)",Remote UK,https://job-boards.greenhouse.io/affirm/jobs/7979134003,Greenhouse,True,2027-01-01
-Monzo,Backend Engineer III,UK,https://job-boards.greenhouse.io/monzo/jobs/6635595,Greenhouse,True,2027-01-01
-Monzo,"Credit Analyst, Business Borrowing",London; Remote (UK),https://job-boards.greenhouse.io/monzo/jobs/8098919,Greenhouse,True,2027-01-01
-Monzo,Engineering Manager,UK,https://job-boards.greenhouse.io/monzo/jobs/5018066,Greenhouse,True,2027-01-01
-Monzo,Lead Data Scientist,UK,https://job-boards.greenhouse.io/monzo/jobs/6369658,Greenhouse,True,2027-01-01
-Monzo,"Lead Product Designer, Growth",UK,https://job-boards.greenhouse.io/monzo/jobs/8185694,Greenhouse,True,2027-01-01
-Monzo,Senior Backend Engineer,UK,https://job-boards.greenhouse.io/monzo/jobs/8392368,Greenhouse,True,2027-01-01
-Monzo,"Senior Credit Analyst, Credit Decisioning Platform",London; Remote (UK),https://job-boards.greenhouse.io/monzo/jobs/8472795,Greenhouse,True,2027-01-01
-Monzo,"Senior Credit Analyst, Flex",London; Remote (UK),https://job-boards.greenhouse.io/monzo/jobs/8098960,Greenhouse,True,2027-01-01
-Monzo,Senior Data Scientist,UK,https://job-boards.greenhouse.io/monzo/jobs/6180814,Greenhouse,True,2027-01-01
-Monzo,Senior Engineering Manager,UK,https://job-boards.greenhouse.io/monzo/jobs/6394676,Greenhouse,True,2027-01-01
-Monzo,Senior Product Marketing Manager,UK,https://job-boards.greenhouse.io/monzo/jobs/7861991,Greenhouse,True,2027-01-01
-Monzo,"Senior Product Marketing Manager, Business Banking",UK,https://job-boards.greenhouse.io/monzo/jobs/8121253,Greenhouse,True,2027-01-01
-Monzo,Senior Staff Backend Engineer,UK,https://job-boards.greenhouse.io/monzo/jobs/6036797,Greenhouse,True,2027-01-01
-Monzo,Senior Third Party Risk Manager,London; Remote (UK),https://job-boards.greenhouse.io/monzo/jobs/8195253,Greenhouse,True,2027-01-01
-Monzo,Staff Backend Engineer,London,https://job-boards.greenhouse.io/monzo/jobs/8392560,Greenhouse,True,2027-01-01
-Monzo,Staff Data Scientist,Barcelona; London; UK,https://job-boards.greenhouse.io/monzo/jobs/8232732,Greenhouse,True,2027-01-01
-Stripe,"Android Engineer, Identity","Seattle, WA; San Francisco, CA; New York City, NY",https://stripe.com/jobs/search?gh_jid=8311069,Greenhouse,True,2027-01-01
-Stripe,"Backend/API Engineer, Money as a Service (Product)",United Kingdom,https://stripe.com/jobs/search?gh_jid=7369543,Greenhouse,True,2027-01-01
-Stripe,"Engineering Manager, Self Serve Direct Onboarding","New York City, San Francisco, Seattle",https://stripe.com/jobs/search?gh_jid=8238489,Greenhouse,True,2027-01-01
-Stripe,"Engineering Manager, Terminal","Toronto, Seattle, San Francisco, New York",https://stripe.com/jobs/search?gh_jid=7769005,Greenhouse,True,2027-01-01
-Stripe,"Full Stack Engineer, Money Movement",London,https://stripe.com/jobs/search?gh_jid=8226261,Greenhouse,True,2027-01-01
-Stripe,International People Risk & Compliance Lead,London,https://stripe.com/jobs/search?gh_jid=8485426,Greenhouse,True,2027-01-01
-Stripe,"Product Manager -FX, Bridge",San Francisco Or New York,https://stripe.com/jobs/search?gh_jid=8223723,Greenhouse,True,2027-01-01
-Stripe,"Product Manager, Connect Growth & Monetization","Seattle, New-York, San Francisco",https://stripe.com/jobs/search?gh_jid=8195440,Greenhouse,True,2027-01-01
-Stripe,"Product Manager, Connected Account Onboarding Experiences","San Francisco, New-York, Seattle",https://stripe.com/jobs/search?gh_jid=8186541,Greenhouse,True,2027-01-01
-Stripe,"Product Manager, Disputes","New York, Chicago, Seattle, San Francisco",https://stripe.com/jobs/search?gh_jid=7983854,Greenhouse,True,2027-01-01
-Stripe,"Product Manager, Foreign Exchange",London,https://stripe.com/jobs/search?gh_jid=8231234,Greenhouse,True,2027-01-01
-Stripe,"Product Manager, Payment Methods, EMEA",London,https://stripe.com/jobs/search?gh_jid=8384780,Greenhouse,True,2027-01-01
-Stripe,Product Manager: New Grad Accelerator,"San Francisco, New York City, Seattle",https://stripe.com/jobs/search?gh_jid=7737124,Greenhouse,True,2027-01-01
-Stripe,Product Marketing Manager,"San Francisco, New York, Seattle, Chicago, Remote, Toronto",https://stripe.com/jobs/search?gh_jid=6348471,Greenhouse,True,2027-01-01
-Stripe,"Product Marketing Manager, Subscriptions","New York, San Francisco, Seattle, Remote",https://stripe.com/jobs/search?gh_jid=8331124,Greenhouse,True,2027-01-01
-Stripe,Product Tax Specialist,"San Francisco, Seattle, New York City",https://stripe.com/jobs/search?gh_jid=8248088,Greenhouse,True,2027-01-01
-Stripe,"Regional Field Marketing Manager, EMEA Platforms",London,https://stripe.com/jobs/search?gh_jid=8284589,Greenhouse,True,2027-01-01
-Stripe,"Senior Staff Product Manager, Risk",London,https://stripe.com/jobs/search?gh_jid=8273741,Greenhouse,True,2027-01-01
-Stripe,"Software Engineer, Money Movement",London,https://stripe.com/jobs/search?gh_jid=7208537,Greenhouse,True,2027-01-01
-Stripe,"Software Engineer, New Grad","San Francisco, Seattle, New York",https://stripe.com/jobs/search?gh_jid=8128744,Greenhouse,True,2027-01-01
-Stripe,"Software Engineer, Secure Devices","New York, New York",https://stripe.com/jobs/search?gh_jid=7982720,Greenhouse,True,2027-01-01
-Stripe,"Solutions Architect, Enterprise (Pre-sales)","San Francisco, CA, Chicago, IL, New York, NY",https://stripe.com/jobs/search?gh_jid=8144185,Greenhouse,True,2027-01-01
-Stripe,"Specialist Solutions Architect, Fraud & Risk","London, UK",https://stripe.com/jobs/search?gh_jid=8331445,Greenhouse,True,2027-01-01
-Stripe,"Staff Engineer, ML Platform","San Francisco, Seattle, New York City",https://stripe.com/jobs/search?gh_jid=7939868,Greenhouse,True,2027-01-01
-Stripe,"Staff Machine Learning Engineer, Financial Connections",New York,https://stripe.com/jobs/search?gh_jid=8148653,Greenhouse,True,2027-01-01
-Stripe,"Staff Product Manager, Agentic Commerce","Seattle, San Francisco, New York",https://stripe.com/jobs/search?gh_jid=8226893,Greenhouse,True,2027-01-01
-Stripe,"Staff Product Manager, Enterprise","San Francisco, Seattle, New York, Chicago, Atlanta, Remote",https://stripe.com/jobs/search?gh_jid=7812856,Greenhouse,True,2027-01-01
-Stripe,"Staff Product Manager, Mobile","New York City, Toronto, Chicago, EMEA, or Remote",https://stripe.com/jobs/search?gh_jid=8140438,Greenhouse,True,2027-01-01
-Stripe,"Staff Security Engineer, Abuse Control",London,https://stripe.com/jobs/search?gh_jid=8211180,Greenhouse,True,2027-01-01
-Stripe,"Staff Software Engineer, High Availability and Disaster Recovery","Seattle, San Francisco, Seattle, New York, Toronto",https://stripe.com/jobs/search?gh_jid=8209967,Greenhouse,True,2027-01-01
-Stripe,"Staff Software Engineer, Network Primitives","New York, NY",https://stripe.com/jobs/search?gh_jid=8470904,Greenhouse,True,2027-01-01
-Stripe,"iOS Engineer, Identity","Seattle, WA; San Francisco, CA; New York City, NY",https://stripe.com/jobs/search?gh_jid=8311082,Greenhouse,True,2027-01-01
-SumUp,Compliance Officer,"London, England, United Kingdom",https://sumup.com/careers/positions/8938525002?gh_jid=8938525002,Greenhouse,True,2027-01-01
-SumUp,Senior Marketing Manager - B2C,"London, England, United Kingdom",https://sumup.com/careers/positions/8690954002?gh_jid=8690954002,Greenhouse,True,2027-01-01
-SumUp,Senior Partnerships Marketing Manager (B2C),"London, England, United Kingdom",https://sumup.com/careers/positions/8996630002?gh_jid=8996630002,Greenhouse,True,2027-01-01
-SumUp,Senior Product Designer,"London, England, United Kingdom",https://sumup.com/careers/positions/8427124002?gh_jid=8427124002,Greenhouse,True,2027-01-01
-SumUp,Senior Product Manager - Consumer Lifecycle,"London, England, United Kingdom",https://sumup.com/careers/positions/8821322002?gh_jid=8821322002,Greenhouse,True,2027-01-01
-buzzfeed,Account Manager,New York,https://boards.greenhouse.io/buzzfeed/jobs/8499546?gh_jid=8499546,Greenhouse,True,2027-01-01
-buzzfeed,Senior Account Manager,New York,https://boards.greenhouse.io/buzzfeed/jobs/8499542?gh_jid=8499542,Greenhouse,True,2027-01-01
-datadog,Major Account Manager (UK),"United Kingdom, Remote",https://careers.datadoghq.com/detail/7244867/?gh_jid=7244867,Greenhouse,True,2027-01-01
-datadog,Senior Marketing Manager - EMEA Executive Programs,"London, United Kingdom",https://careers.datadoghq.com/detail/8473493/?gh_jid=8473493,Greenhouse,True,2027-01-01
-deliveroo,"Account Manager (Bexleyheath/Orpington, Sidcup)","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8352921,Greenhouse,True,2027-01-01
-deliveroo,Account Manager - French Speaking,"Manchester, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8202576,Greenhouse,True,2027-01-01
-deliveroo,Analytics Engineering Manager,"London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8306849,Greenhouse,True,2027-01-01
-deliveroo,Aviation Regulatory Lead - Drone Delivery,"London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8331009,Greenhouse,True,2027-01-01
-deliveroo,Engineering Manager - Catalog Enrichment,"London, England; London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8494577,Greenhouse,True,2027-01-01
-deliveroo,Engineering Manager - Chat Platform,"London, England; London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8352549,Greenhouse,True,2027-01-01
-deliveroo,Engineering Manager - Unified Platform,"London, England; London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8334695,Greenhouse,True,2027-01-01
-deliveroo,Graduate Product Designer 2027 (London),"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8331619,Greenhouse,True,2027-01-01
-deliveroo,Machine Learning Engineering Manager - Personalisation,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8276181,Greenhouse,True,2027-01-01
-deliveroo,"Marketing Manager, Merchant Funded Promotions","London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8494584,Greenhouse,True,2027-01-01
-deliveroo,"Marketing Manager, Merchant Funded Promotions","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8494442,Greenhouse,True,2027-01-01
-deliveroo,"Marketing Manager, New Customer & Early Life Promo & Lifecycle","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8494184,Greenhouse,True,2027-01-01
-deliveroo,"Marketing Manager, Paid & Brand Channels","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8495537,Greenhouse,True,2027-01-01
-deliveroo,"National Account Manager, QSR","London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8403460,Greenhouse,True,2027-01-01
-deliveroo,"Partner Marketing Manager, Restaurants","London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8494120,Greenhouse,True,2027-01-01
-deliveroo,"Product Manager, Discovery","London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8312495,Greenhouse,True,2027-01-01
-deliveroo,"Product Manager, Finance Engineering","London, England",https://job-boards.greenhouse.io/deliveroo/jobs/8206313,Greenhouse,True,2027-01-01
-deliveroo,"Product Manager, Merchant Selection","London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8457693,Greenhouse,True,2027-01-01
-deliveroo,"Product Manager, Pricing","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8330743,Greenhouse,True,2027-01-01
-deliveroo,"Programme Manager, Commercial Incentives","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8399146,Greenhouse,True,2027-01-01
-deliveroo,Senior Commercial Manager,"Birmingham, United Kingdom; London, England; Manchester, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8414109,Greenhouse,True,2027-01-01
-deliveroo,Senior Data Scientist (Economist),"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8242432,Greenhouse,True,2027-01-01
-deliveroo,Senior Data Scientist - Business Operations,"London, England",https://job-boards.greenhouse.io/deliveroo/jobs/8202582,Greenhouse,True,2027-01-01
-deliveroo,Senior Data Scientist - Experimentation,"London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8220065,Greenhouse,True,2027-01-01
-deliveroo,Senior Machine Learning Engineer - Recommendations,"London, England",https://job-boards.greenhouse.io/deliveroo/jobs/8261231,Greenhouse,True,2027-01-01
-deliveroo,Senior Machine Learning Engineer - Search,"London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8441622,Greenhouse,True,2027-01-01
-deliveroo,"Senior Marketing Manager, Integrated Marketing","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8300330,Greenhouse,True,2027-01-01
-deliveroo,"Senior Marketing Manager, Retail","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8412039,Greenhouse,True,2027-01-01
-deliveroo,Senior National Account Manager,"London, England",https://job-boards.greenhouse.io/deliveroo/jobs/8202380,Greenhouse,True,2027-01-01
-deliveroo,"Senior Partner Marketing Manager, Retail","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8419359,Greenhouse,True,2027-01-01
-deliveroo,Senior Product Data Scientist,"London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8220072,Greenhouse,True,2027-01-01
-deliveroo,"Senior Product Manager, New Verticals","London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8206045,Greenhouse,True,2027-01-01
-deliveroo,"Senior Product Manager, Retail","London, England",https://job-boards.greenhouse.io/deliveroo/jobs/8206035,Greenhouse,True,2027-01-01
-deliveroo,"Senior Product Manager, Trust & Safety, Integrity and Fraud","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8206613,Greenhouse,True,2027-01-01
-deliveroo,"Senior Security Engineer, Proactive Security","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8512600,Greenhouse,True,2027-01-01
-deliveroo,Senior Software Engineer (Backend)- Merchants,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8276259,Greenhouse,True,2027-01-01
-deliveroo,Senior Software Engineer (Full Stack) - EMEA Pricing and Affordability,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8413856,Greenhouse,True,2027-01-01
-deliveroo,Senior Software Engineer (Full-Stack) - Home Page and Merchandising Platform,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8276280,Greenhouse,True,2027-01-01
-deliveroo,Senior Software Engineer (Full-Stack) - Merchants,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8276118,Greenhouse,True,2027-01-01
-deliveroo,Senior Software Engineer - Android,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8202417,Greenhouse,True,2027-01-01
-deliveroo,Senior Software Engineer - iOS,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8202448,Greenhouse,True,2027-01-01
-deliveroo,"Senior Software Engineer, Backend - New Verticals","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8243077,Greenhouse,True,2027-01-01
-deliveroo,"Senior Software Engineer, Event Streaming Systems","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8206057,Greenhouse,True,2027-01-01
-deliveroo,"Senior Software Engineer, Full-Stack - New Verticals","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8249733,Greenhouse,True,2027-01-01
-deliveroo,Senior Technical Programme Manager - Money,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8206515,Greenhouse,True,2027-01-01
-deliveroo,"Senior Technical Programme Manager, Foundations","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8488083,Greenhouse,True,2027-01-01
-deliveroo,Software Engineer - AI Tooling Core + Applications,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8437737,Greenhouse,True,2027-01-01
-deliveroo,Software Engineer - Global Memberships Platform,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8416977,Greenhouse,True,2027-01-01
-deliveroo,Software Engineer II (Full-Stack) - Growth,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8286801,Greenhouse,True,2027-01-01
-deliveroo,Software Engineer II - Android,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8202481,Greenhouse,True,2027-01-01
-deliveroo,Software Engineer II - Code Context,"London, England",https://job-boards.greenhouse.io/deliveroo/jobs/8312275,Greenhouse,True,2027-01-01
-deliveroo,Software Engineer II - Full-Stack (User Data & Service team),"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8476426,Greenhouse,True,2027-01-01
-deliveroo,"Software Engineer, Backend (BI Platform)","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8206463,Greenhouse,True,2027-01-01
-deliveroo,"Software Engineer, New Grad","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8202627,Greenhouse,True,2027-01-01
-deliveroo,"Software Platform Engineer, EU Traffic","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8334486,Greenhouse,True,2027-01-01
-deliveroo,Staff Machine Learning Engineer - Search,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8446881,Greenhouse,True,2027-01-01
-deliveroo,"Staff Product Manager, Generative AI Platform","London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8206345,Greenhouse,True,2027-01-01
-deliveroo,Staff Software Engineer - Full Stack - New Verticals,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8281030,Greenhouse,True,2027-01-01
-deliveroo,Staff Software Engineer - Full-Stack,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8202560,Greenhouse,True,2027-01-01
-deliveroo,Staff Software Engineer - New Verticals,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8202586,Greenhouse,True,2027-01-01
-deliveroo,"Staff Software Engineer, Event Streaming Systems","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8206055,Greenhouse,True,2027-01-01
-elastic,Senior Product Manager (Product Operations and Analytics) - Security Solutions,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8507448&gh_jid=8507448,Greenhouse,True,2027-01-01
-elastic,Senior Product Manager - Self service cloud,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8041210&gh_jid=8041210,Greenhouse,True,2027-01-01
-elastic,Senior Software Engineer - Agent Framework,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8495047&gh_jid=8495047,Greenhouse,True,2027-01-01
-elastic,Senior Software Engineer - Serverless - Platform Control Plane,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558,Greenhouse,True,2027-01-01
-elastic,Senior Software Engineer - Vector Search - Elasticsearch,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174,Greenhouse,True,2027-01-01
-elastic,"Senior Software Engineer, AI Observability",United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8494028&gh_jid=8494028,Greenhouse,True,2027-01-01
-elastic,Senior Solution Architect,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8509511&gh_jid=8509511,Greenhouse,True,2027-01-01
-elastic,Site Reliability Engineer - Platform Reliability,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039,Greenhouse,True,2027-01-01
-elastic,Software Engineer II - Kibana Platform Security,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891,Greenhouse,True,2027-01-01
-elastic,Solutions Architect (Pre Sales) - Defence,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8392706&gh_jid=8392706,Greenhouse,True,2027-01-01
-figma,"Growth Marketing Manager - Figma Weave (New York, United States)","New York, NY",https://boards.greenhouse.io/figma/jobs/6278330004?gh_jid=6278330004,Greenhouse,True,2027-01-01
-figma,"International Communications Manager (London, United Kingdom)","London, England",https://boards.greenhouse.io/figma/jobs/6293029004?gh_jid=6293029004,Greenhouse,True,2027-01-01
-figma,"Software Engineer - AI Product (London, United Kingdom)","London, England",https://boards.greenhouse.io/figma/jobs/5551697004?gh_jid=5551697004,Greenhouse,True,2027-01-01
-mongodb,"Manager, Site Reliability Engineering - Storage Layer Service",New York City,https://www.mongodb.com/careers/job/?gh_jid=7743304,Greenhouse,True,2027-01-01
-mongodb,Senior Financial Analyst,New York City,https://www.mongodb.com/careers/job/?gh_jid=8463001,Greenhouse,True,2027-01-01
-mongodb,"Senior Product Manager, Technical Services Engineering",Austin; New York City; Palo Alto; Seattle,https://www.mongodb.com/careers/job/?gh_jid=7975695,Greenhouse,True,2027-01-01
-mongodb,Senior Software Engineer,New York City,https://www.mongodb.com/careers/job/?gh_jid=7870848,Greenhouse,True,2027-01-01
-mongodb,"Senior Software Engineer, Atlas Clusters",New York City; San Francisco,https://www.mongodb.com/careers/job/?gh_jid=8486016,Greenhouse,True,2027-01-01
-mongodb,"Senior Software Engineer, Atlas Clusters Platform",New York City,https://www.mongodb.com/careers/job/?gh_jid=8463005,Greenhouse,True,2027-01-01
-mongodb,"Senior Software Engineer, Deployments",Boston; Miami; New Jersey; New York City; Princeton; Raleigh; Washington DC,https://www.mongodb.com/careers/job/?gh_jid=7727910,Greenhouse,True,2027-01-01
-mongodb,Senior Solutions Architect,London,https://www.mongodb.com/careers/job/?gh_jid=8345848,Greenhouse,True,2027-01-01
-mongodb,Senior Solutions Architect (Pre-Sales),New York City,https://www.mongodb.com/careers/job/?gh_jid=8311246,Greenhouse,True,2027-01-01
-mongodb,Senior Solutions Architect (Real Time Analytics),New York City,https://www.mongodb.com/careers/job/?gh_jid=8413989,Greenhouse,True,2027-01-01
-mongodb,Senior Solutions Architect - (Real-Time Analytics Specialist),Great Britain; London,https://www.mongodb.com/careers/job/?gh_jid=8438421,Greenhouse,True,2027-01-01
-mongodb,Site Reliability Engineer 3,New York City,https://www.mongodb.com/careers/job/?gh_jid=7821316,Greenhouse,True,2027-01-01
-mongodb,"Software Engineer 2, Atlas Growth Partner Integrations",New York City,https://www.mongodb.com/careers/job/?gh_jid=8383896,Greenhouse,True,2027-01-01
-mongodb,"Software Engineer 3, Atlas Agent Engine",New York City,https://www.mongodb.com/careers/job/?gh_jid=8366703,Greenhouse,True,2027-01-01
-mongodb,"Software Engineer 3, Atlas Clusters Platform",New York City,https://www.mongodb.com/careers/job/?gh_jid=8089859,Greenhouse,True,2027-01-01
-mongodb,"Software Engineer 3, Atlas Clusters Platform",New York City,https://www.mongodb.com/careers/job/?gh_jid=8351199,Greenhouse,True,2027-01-01
-mongodb,"Software Engineer 3, Atlas Clusters Workload Management",New York City,https://www.mongodb.com/careers/job/?gh_jid=8367902,Greenhouse,True,2027-01-01
-mongodb,"Software Engineer 3, Billing Platform",New York City,https://www.mongodb.com/careers/job/?gh_jid=8435729,Greenhouse,True,2027-01-01
-mongodb,"Staff Site Reliability Engineer, Infrastructure Security",Austin; Boston; Chicago; Dallas; Denver; New York; San Francisco; Seattle; Washington DC,https://www.mongodb.com/careers/job/?gh_jid=6982487,Greenhouse,True,2027-01-01
-reddit,"Client Account Manager, Large Customer Sales (Media & Entertainment)","New York City, NY",https://job-boards.greenhouse.io/reddit/jobs/8443418,Greenhouse,True,2027-01-01
-reddit,"Client Account Manager, Large Customer Sales (Pharma)","Chicago, IL; New York City, NY; San Francisco, CA",https://job-boards.greenhouse.io/reddit/jobs/8465230,Greenhouse,True,2027-01-01
-reddit,"Client Account Manager, Large Customer Sales (Tech)","New York City, NY; San Francisco, CA",https://job-boards.greenhouse.io/reddit/jobs/8444258,Greenhouse,True,2027-01-01
-reddit,"Engineering Manager, Ads Product Catalogs",Remote - United Kingdom,https://job-boards.greenhouse.io/reddit/jobs/8330450,Greenhouse,True,2027-01-01
-reddit,"Senior Client Account Manager, App Dev Enterprise","New York City, NY",https://job-boards.greenhouse.io/reddit/jobs/8442276,Greenhouse,True,2027-01-01
-reddit,"Senior Client Account Manager, Large Customer Sales (Financial Services)","New York City, NY",https://job-boards.greenhouse.io/reddit/jobs/8411910,Greenhouse,True,2027-01-01
-reddit,"Senior Client Account Manager, Mid-Market (Goods - Shopping)","New York City, NY",https://job-boards.greenhouse.io/reddit/jobs/8351484,Greenhouse,True,2027-01-01
-reddit,"Senior Product Manager, GTM Automation","Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",https://job-boards.greenhouse.io/reddit/jobs/8415027,Greenhouse,True,2027-01-01
-reddit,"Staff Machine Learning Engineer, Ads Foundational Representations",Remote - United Kingdom,https://job-boards.greenhouse.io/reddit/jobs/8018513,Greenhouse,True,2027-01-01
-reddit,"Staff Machine Learning Engineer, Ads Foundational Representations","New York City, NY",https://job-boards.greenhouse.io/reddit/jobs/8382925,Greenhouse,True,2027-01-01
+Care UK,Bank Registered Nurse,UK,https://apply.careuk.com/vacancies/8101/apply/,Care UK,True,2027-01-02
+Care UK,Bank Registered Nurse,UK,https://apply.careuk.com/vacancies/5397/apply/,Care UK,True,2027-01-02
+Care UK,Bank Registered Nurse,UK,https://apply.careuk.com/vacancies/6630/apply/,Care UK,True,2027-01-02
+Care UK,Registered General Nurse,UK,https://apply.careuk.com/vacancies/426/apply/,Care UK,True,2027-01-02
+Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/428/apply/,Care UK,True,2027-01-02
+Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/8578/apply/,Care UK,True,2027-01-02
+Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/430/apply/,Care UK,True,2027-01-02
+Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/7780/apply/,Care UK,True,2027-01-02
+Care UK,Registered Nurse,UK,https://apply.careuk.com/vacancies/432/apply/,Care UK,True,2027-01-02
+Affirm,Senior Product Manager,Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8240896003,Greenhouse,True,2027-01-02
+Affirm,Senior Product Manager,Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8020318003,Greenhouse,True,2027-01-02
+Affirm,"Senior Software Engineer, Backend (Identity International)",Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8229177003,Greenhouse,True,2027-01-02
+Affirm,"Senior Software Engineer, Backend (International Payments)",Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8201467003,Greenhouse,True,2027-01-02
+Affirm,"Senior Software Engineer, Fullstack (International Accelerator)",Remote UK,https://job-boards.greenhouse.io/affirm/jobs/7827039003,Greenhouse,True,2027-01-02
+Affirm,"Software Engineer II, Backend",Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8201566003,Greenhouse,True,2027-01-02
+Affirm,"Software Engineer II, Full stack (Open Banking)",Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8197543003,Greenhouse,True,2027-01-02
+Affirm,Staff Machine Learning Engineer (Credit International ML),Remote UK,https://job-boards.greenhouse.io/affirm/jobs/8231491003,Greenhouse,True,2027-01-02
+Affirm,"Staff Software Engineer, Backend (Identity International)",Remote UK,https://job-boards.greenhouse.io/affirm/jobs/7979134003,Greenhouse,True,2027-01-02
+Monzo,Backend Engineer III,UK,https://job-boards.greenhouse.io/monzo/jobs/6635595,Greenhouse,True,2027-01-02
+Monzo,"Credit Analyst, Business Borrowing",London; Remote (UK),https://job-boards.greenhouse.io/monzo/jobs/8098919,Greenhouse,True,2027-01-02
+Monzo,Engineering Manager,UK,https://job-boards.greenhouse.io/monzo/jobs/5018066,Greenhouse,True,2027-01-02
+Monzo,Lead Data Scientist,UK,https://job-boards.greenhouse.io/monzo/jobs/6369658,Greenhouse,True,2027-01-02
+Monzo,"Lead Product Designer, Growth",UK,https://job-boards.greenhouse.io/monzo/jobs/8185694,Greenhouse,True,2027-01-02
+Monzo,Senior Backend Engineer,UK,https://job-boards.greenhouse.io/monzo/jobs/8392368,Greenhouse,True,2027-01-02
+Monzo,"Senior Credit Analyst, Credit Decisioning Platform",London; Remote (UK),https://job-boards.greenhouse.io/monzo/jobs/8472795,Greenhouse,True,2027-01-02
+Monzo,"Senior Credit Analyst, Flex",London; Remote (UK),https://job-boards.greenhouse.io/monzo/jobs/8098960,Greenhouse,True,2027-01-02
+Monzo,Senior Data Scientist,UK,https://job-boards.greenhouse.io/monzo/jobs/6180814,Greenhouse,True,2027-01-02
+Monzo,Senior Engineering Manager,UK,https://job-boards.greenhouse.io/monzo/jobs/6394676,Greenhouse,True,2027-01-02
+Monzo,Senior Product Marketing Manager,UK,https://job-boards.greenhouse.io/monzo/jobs/7861991,Greenhouse,True,2027-01-02
+Monzo,"Senior Product Marketing Manager, Business Banking",UK,https://job-boards.greenhouse.io/monzo/jobs/8121253,Greenhouse,True,2027-01-02
+Monzo,Senior Staff Backend Engineer,UK,https://job-boards.greenhouse.io/monzo/jobs/6036797,Greenhouse,True,2027-01-02
+Monzo,Senior Third Party Risk Manager,London; Remote (UK),https://job-boards.greenhouse.io/monzo/jobs/8195253,Greenhouse,True,2027-01-02
+Monzo,Staff Backend Engineer,London,https://job-boards.greenhouse.io/monzo/jobs/8392560,Greenhouse,True,2027-01-02
+Monzo,Staff Data Scientist,Barcelona; London; UK,https://job-boards.greenhouse.io/monzo/jobs/8232732,Greenhouse,True,2027-01-02
+Stripe,"Android Engineer, Identity","Seattle, WA; San Francisco, CA; New York City, NY",https://stripe.com/jobs/search?gh_jid=8311069,Greenhouse,True,2027-01-02
+Stripe,"Backend/API Engineer, Money as a Service (Product)",United Kingdom,https://stripe.com/jobs/search?gh_jid=7369543,Greenhouse,True,2027-01-02
+Stripe,"Engineering Manager, Self Serve Direct Onboarding","New York City, San Francisco, Seattle",https://stripe.com/jobs/search?gh_jid=8238489,Greenhouse,True,2027-01-02
+Stripe,"Engineering Manager, Terminal","Toronto, Seattle, San Francisco, New York",https://stripe.com/jobs/search?gh_jid=7769005,Greenhouse,True,2027-01-02
+Stripe,"Full Stack Engineer, Money Movement",London,https://stripe.com/jobs/search?gh_jid=8226261,Greenhouse,True,2027-01-02
+Stripe,International People Risk & Compliance Lead,London,https://stripe.com/jobs/search?gh_jid=8485426,Greenhouse,True,2027-01-02
+Stripe,"Product Manager -FX, Bridge",San Francisco Or New York,https://stripe.com/jobs/search?gh_jid=8223723,Greenhouse,True,2027-01-02
+Stripe,"Product Manager, Connect Growth & Monetization","Seattle, New-York, San Francisco",https://stripe.com/jobs/search?gh_jid=8195440,Greenhouse,True,2027-01-02
+Stripe,"Product Manager, Connected Account Onboarding Experiences","San Francisco, New-York, Seattle",https://stripe.com/jobs/search?gh_jid=8186541,Greenhouse,True,2027-01-02
+Stripe,"Product Manager, Disputes","New York, Chicago, Seattle, San Francisco",https://stripe.com/jobs/search?gh_jid=7983854,Greenhouse,True,2027-01-02
+Stripe,"Product Manager, Foreign Exchange",London,https://stripe.com/jobs/search?gh_jid=8231234,Greenhouse,True,2027-01-02
+Stripe,"Product Manager, Payment Methods, EMEA",London,https://stripe.com/jobs/search?gh_jid=8384780,Greenhouse,True,2027-01-02
+Stripe,Product Manager: New Grad Accelerator,"San Francisco, New York City, Seattle",https://stripe.com/jobs/search?gh_jid=7737124,Greenhouse,True,2027-01-02
+Stripe,Product Marketing Manager,"San Francisco, New York, Seattle, Chicago, Remote, Toronto",https://stripe.com/jobs/search?gh_jid=6348471,Greenhouse,True,2027-01-02
+Stripe,"Product Marketing Manager, Subscriptions","New York, San Francisco, Seattle, Remote",https://stripe.com/jobs/search?gh_jid=8331124,Greenhouse,True,2027-01-02
+Stripe,Product Tax Specialist,"San Francisco, Seattle, New York City",https://stripe.com/jobs/search?gh_jid=8248088,Greenhouse,True,2027-01-02
+Stripe,"Regional Field Marketing Manager, EMEA Platforms",London,https://stripe.com/jobs/search?gh_jid=8284589,Greenhouse,True,2027-01-02
+Stripe,"Senior Staff Product Manager, Risk",London,https://stripe.com/jobs/search?gh_jid=8273741,Greenhouse,True,2027-01-02
+Stripe,"Software Engineer, Money Movement",London,https://stripe.com/jobs/search?gh_jid=7208537,Greenhouse,True,2027-01-02
+Stripe,"Software Engineer, New Grad","San Francisco, Seattle, New York",https://stripe.com/jobs/search?gh_jid=8128744,Greenhouse,True,2027-01-02
+Stripe,"Software Engineer, Secure Devices","New York, New York",https://stripe.com/jobs/search?gh_jid=7982720,Greenhouse,True,2027-01-02
+Stripe,"Solutions Architect, Enterprise (Pre-sales)","San Francisco, CA, Chicago, IL, New York, NY",https://stripe.com/jobs/search?gh_jid=8144185,Greenhouse,True,2027-01-02
+Stripe,"Specialist Solutions Architect, Fraud & Risk","London, UK",https://stripe.com/jobs/search?gh_jid=8331445,Greenhouse,True,2027-01-02
+Stripe,"Staff Engineer, ML Platform","San Francisco, Seattle, New York City",https://stripe.com/jobs/search?gh_jid=7939868,Greenhouse,True,2027-01-02
+Stripe,"Staff Machine Learning Engineer, Financial Connections",New York,https://stripe.com/jobs/search?gh_jid=8148653,Greenhouse,True,2027-01-02
+Stripe,"Staff Product Manager, Agentic Commerce","Seattle, San Francisco, New York",https://stripe.com/jobs/search?gh_jid=8226893,Greenhouse,True,2027-01-02
+Stripe,"Staff Product Manager, Enterprise","San Francisco, Seattle, New York, Chicago, Atlanta, Remote",https://stripe.com/jobs/search?gh_jid=7812856,Greenhouse,True,2027-01-02
+Stripe,"Staff Product Manager, Mobile","New York City, Toronto, Chicago, EMEA, or Remote",https://stripe.com/jobs/search?gh_jid=8140438,Greenhouse,True,2027-01-02
+Stripe,"Staff Security Engineer, Abuse Control",London,https://stripe.com/jobs/search?gh_jid=8211180,Greenhouse,True,2027-01-02
+Stripe,"Staff Software Engineer, High Availability and Disaster Recovery","Seattle, San Francisco, Seattle, New York, Toronto",https://stripe.com/jobs/search?gh_jid=8209967,Greenhouse,True,2027-01-02
+Stripe,"Staff Software Engineer, Network Primitives","New York, NY",https://stripe.com/jobs/search?gh_jid=8470904,Greenhouse,True,2027-01-02
+Stripe,"iOS Engineer, Identity","Seattle, WA; San Francisco, CA; New York City, NY",https://stripe.com/jobs/search?gh_jid=8311082,Greenhouse,True,2027-01-02
+SumUp,Compliance Officer,"London, England, United Kingdom",https://sumup.com/careers/positions/8938525002?gh_jid=8938525002,Greenhouse,True,2027-01-02
+SumUp,Senior Marketing Manager - B2C,"London, England, United Kingdom",https://sumup.com/careers/positions/8690954002?gh_jid=8690954002,Greenhouse,True,2027-01-02
+SumUp,Senior Product Designer,"London, England, United Kingdom",https://sumup.com/careers/positions/8427124002?gh_jid=8427124002,Greenhouse,True,2027-01-02
+SumUp,Senior Product Manager - Consumer Lifecycle,"London, England, United Kingdom",https://sumup.com/careers/positions/8821322002?gh_jid=8821322002,Greenhouse,True,2027-01-02
+buzzfeed,Account Manager,New York,https://boards.greenhouse.io/buzzfeed/jobs/8499546?gh_jid=8499546,Greenhouse,True,2027-01-02
+buzzfeed,Senior Account Manager,New York,https://boards.greenhouse.io/buzzfeed/jobs/8499542?gh_jid=8499542,Greenhouse,True,2027-01-02
+datadog,Major Account Manager (UK),"United Kingdom, Remote",https://careers.datadoghq.com/detail/7244867/?gh_jid=7244867,Greenhouse,True,2027-01-02
+datadog,Senior Marketing Manager - EMEA Executive Programs,"London, United Kingdom",https://careers.datadoghq.com/detail/8473493/?gh_jid=8473493,Greenhouse,True,2027-01-02
+deliveroo,"Account Manager (Bexleyheath/Orpington, Sidcup)","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8352921,Greenhouse,True,2027-01-02
+deliveroo,Account Manager - French Speaking,"Manchester, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8202576,Greenhouse,True,2027-01-02
+deliveroo,Analytics Engineering Manager,"London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8306849,Greenhouse,True,2027-01-02
+deliveroo,Aviation Regulatory Lead - Drone Delivery,"London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8331009,Greenhouse,True,2027-01-02
+deliveroo,Engineering Manager - Catalog Enrichment,"London, England; London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8494577,Greenhouse,True,2027-01-02
+deliveroo,Engineering Manager - Chat Platform,"London, England; London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8352549,Greenhouse,True,2027-01-02
+deliveroo,Engineering Manager - Unified Platform,"London, England; London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8334695,Greenhouse,True,2027-01-02
+deliveroo,Graduate Product Designer 2027 (London),"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8331619,Greenhouse,True,2027-01-02
+deliveroo,Machine Learning Engineering Manager - Personalisation,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8276181,Greenhouse,True,2027-01-02
+deliveroo,"Marketing Manager, Merchant Funded Promotions","London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8494584,Greenhouse,True,2027-01-02
+deliveroo,"Marketing Manager, Merchant Funded Promotions","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8494442,Greenhouse,True,2027-01-02
+deliveroo,"Marketing Manager, New Customer & Early Life Promo & Lifecycle","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8494184,Greenhouse,True,2027-01-02
+deliveroo,"Marketing Manager, Paid & Brand Channels","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8495537,Greenhouse,True,2027-01-02
+deliveroo,"National Account Manager, QSR","London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8403460,Greenhouse,True,2027-01-02
+deliveroo,"Partner Marketing Manager, Restaurants","London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8494120,Greenhouse,True,2027-01-02
+deliveroo,"Product Manager, Discovery","London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8312495,Greenhouse,True,2027-01-02
+deliveroo,"Product Manager, Finance Engineering","London, England",https://job-boards.greenhouse.io/deliveroo/jobs/8206313,Greenhouse,True,2027-01-02
+deliveroo,"Product Manager, Merchant Selection","London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8457693,Greenhouse,True,2027-01-02
+deliveroo,"Product Manager, Pricing","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8330743,Greenhouse,True,2027-01-02
+deliveroo,"Programme Manager, Commercial Incentives","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8399146,Greenhouse,True,2027-01-02
+deliveroo,Senior Commercial Manager,"Birmingham, United Kingdom; London, England; Manchester, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8414109,Greenhouse,True,2027-01-02
+deliveroo,Senior Data Scientist (Economist),"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8242432,Greenhouse,True,2027-01-02
+deliveroo,Senior Data Scientist - Business Operations,"London, England",https://job-boards.greenhouse.io/deliveroo/jobs/8202582,Greenhouse,True,2027-01-02
+deliveroo,Senior Data Scientist - Experimentation,"London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8220065,Greenhouse,True,2027-01-02
+deliveroo,Senior Machine Learning Engineer - Recommendations,"London, England",https://job-boards.greenhouse.io/deliveroo/jobs/8261231,Greenhouse,True,2027-01-02
+deliveroo,Senior Machine Learning Engineer - Search,"London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8441622,Greenhouse,True,2027-01-02
+deliveroo,"Senior Marketing Manager, Integrated Marketing","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8300330,Greenhouse,True,2027-01-02
+deliveroo,"Senior Marketing Manager, Retail","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8412039,Greenhouse,True,2027-01-02
+deliveroo,Senior National Account Manager,"London, England",https://job-boards.greenhouse.io/deliveroo/jobs/8202380,Greenhouse,True,2027-01-02
+deliveroo,"Senior Partner Marketing Manager, Retail","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8419359,Greenhouse,True,2027-01-02
+deliveroo,Senior Product Data Scientist,"London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8220072,Greenhouse,True,2027-01-02
+deliveroo,"Senior Product Manager, New Verticals","London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8206045,Greenhouse,True,2027-01-02
+deliveroo,"Senior Product Manager, Retail","London, England",https://job-boards.greenhouse.io/deliveroo/jobs/8206035,Greenhouse,True,2027-01-02
+deliveroo,"Senior Product Manager, Trust & Safety, Integrity and Fraud","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8206613,Greenhouse,True,2027-01-02
+deliveroo,"Senior Security Engineer, Proactive Security","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8512600,Greenhouse,True,2027-01-02
+deliveroo,Senior Software Engineer (Backend)- Merchants,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8276259,Greenhouse,True,2027-01-02
+deliveroo,Senior Software Engineer (Full Stack) - EMEA Pricing and Affordability,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8413856,Greenhouse,True,2027-01-02
+deliveroo,Senior Software Engineer (Full-Stack) - Home Page and Merchandising Platform,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8276280,Greenhouse,True,2027-01-02
+deliveroo,Senior Software Engineer (Full-Stack) - Merchants,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8276118,Greenhouse,True,2027-01-02
+deliveroo,Senior Software Engineer - Android,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8202417,Greenhouse,True,2027-01-02
+deliveroo,Senior Software Engineer - iOS,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8202448,Greenhouse,True,2027-01-02
+deliveroo,"Senior Software Engineer, Backend - New Verticals","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8243077,Greenhouse,True,2027-01-02
+deliveroo,"Senior Software Engineer, Event Streaming Systems","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8206057,Greenhouse,True,2027-01-02
+deliveroo,"Senior Software Engineer, Full-Stack - New Verticals","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8249733,Greenhouse,True,2027-01-02
+deliveroo,Senior Technical Programme Manager - Money,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8206515,Greenhouse,True,2027-01-02
+deliveroo,"Senior Technical Programme Manager, Foundations","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8488083,Greenhouse,True,2027-01-02
+deliveroo,Software Engineer - AI Tooling Core + Applications,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8437737,Greenhouse,True,2027-01-02
+deliveroo,Software Engineer - Global Memberships Platform,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8416977,Greenhouse,True,2027-01-02
+deliveroo,Software Engineer II (Full-Stack) - Growth,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8286801,Greenhouse,True,2027-01-02
+deliveroo,Software Engineer II - Android,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8202481,Greenhouse,True,2027-01-02
+deliveroo,Software Engineer II - Code Context,"London, England",https://job-boards.greenhouse.io/deliveroo/jobs/8312275,Greenhouse,True,2027-01-02
+deliveroo,Software Engineer II - Full-Stack (User Data & Service team),"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8476426,Greenhouse,True,2027-01-02
+deliveroo,"Software Engineer, Backend (BI Platform)","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8206463,Greenhouse,True,2027-01-02
+deliveroo,"Software Engineer, New Grad","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8202627,Greenhouse,True,2027-01-02
+deliveroo,"Software Platform Engineer, EU Traffic","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8334486,Greenhouse,True,2027-01-02
+deliveroo,Staff Machine Learning Engineer - Search,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8446881,Greenhouse,True,2027-01-02
+deliveroo,"Staff Product Manager, Generative AI Platform","London, United Kingdom",https://job-boards.greenhouse.io/deliveroo/jobs/8206345,Greenhouse,True,2027-01-02
+deliveroo,Staff Software Engineer - Full Stack - New Verticals,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8281030,Greenhouse,True,2027-01-02
+deliveroo,Staff Software Engineer - Full-Stack,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8202560,Greenhouse,True,2027-01-02
+deliveroo,Staff Software Engineer - New Verticals,"London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8202586,Greenhouse,True,2027-01-02
+deliveroo,"Staff Software Engineer, Event Streaming Systems","London, United Kingdom - Deliveroo",https://job-boards.greenhouse.io/deliveroo/jobs/8206055,Greenhouse,True,2027-01-02
+elastic,Senior Product Manager (Product Operations and Analytics) - Security Solutions,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8507448&gh_jid=8507448,Greenhouse,True,2027-01-02
+elastic,Senior Product Manager - Self service cloud,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8041210&gh_jid=8041210,Greenhouse,True,2027-01-02
+elastic,Senior Software Engineer - Agent Framework,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8495047&gh_jid=8495047,Greenhouse,True,2027-01-02
+elastic,Senior Software Engineer - Serverless - Platform Control Plane,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558,Greenhouse,True,2027-01-02
+elastic,Senior Software Engineer - Vector Search - Elasticsearch,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174,Greenhouse,True,2027-01-02
+elastic,"Senior Software Engineer, AI Observability",United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8494028&gh_jid=8494028,Greenhouse,True,2027-01-02
+elastic,Senior Solution Architect,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8509511&gh_jid=8509511,Greenhouse,True,2027-01-02
+elastic,Site Reliability Engineer - Platform Reliability,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039,Greenhouse,True,2027-01-02
+elastic,Software Engineer II - Kibana Platform Security,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891,Greenhouse,True,2027-01-02
+elastic,Solutions Architect (Pre Sales) - Defence,United Kingdom,https://jobs.elastic.co/jobs?gh_jid=8392706&gh_jid=8392706,Greenhouse,True,2027-01-02
+figma,"Growth Marketing Manager - Figma Weave (New York, United States)","New York, NY",https://boards.greenhouse.io/figma/jobs/6278330004?gh_jid=6278330004,Greenhouse,True,2027-01-02
+figma,"International Communications Manager (London, United Kingdom)","London, England",https://boards.greenhouse.io/figma/jobs/6293029004?gh_jid=6293029004,Greenhouse,True,2027-01-02
+figma,"Software Engineer - AI Product (London, United Kingdom)","London, England",https://boards.greenhouse.io/figma/jobs/5551697004?gh_jid=5551697004,Greenhouse,True,2027-01-02
+mongodb,"Manager, Site Reliability Engineering - Storage Layer Service",New York City,https://www.mongodb.com/careers/job/?gh_jid=7743304,Greenhouse,True,2027-01-02
+mongodb,Senior Financial Analyst,New York City,https://www.mongodb.com/careers/job/?gh_jid=8463001,Greenhouse,True,2027-01-02
+mongodb,"Senior Product Manager, Technical Services Engineering",Austin; New York City; Palo Alto; Seattle,https://www.mongodb.com/careers/job/?gh_jid=7975695,Greenhouse,True,2027-01-02
+mongodb,Senior Software Engineer,New York City,https://www.mongodb.com/careers/job/?gh_jid=7870848,Greenhouse,True,2027-01-02
+mongodb,"Senior Software Engineer, Atlas Clusters",New York City; San Francisco,https://www.mongodb.com/careers/job/?gh_jid=8486016,Greenhouse,True,2027-01-02
+mongodb,"Senior Software Engineer, Atlas Clusters Platform",New York City,https://www.mongodb.com/careers/job/?gh_jid=8463005,Greenhouse,True,2027-01-02
+mongodb,"Senior Software Engineer, Deployments",Boston; Miami; New Jersey; New York City; Princeton; Raleigh; Washington DC,https://www.mongodb.com/careers/job/?gh_jid=7727910,Greenhouse,True,2027-01-02
+mongodb,Senior Solutions Architect,London,https://www.mongodb.com/careers/job/?gh_jid=8345848,Greenhouse,True,2027-01-02
+mongodb,Senior Solutions Architect (Pre-Sales),New York City,https://www.mongodb.com/careers/job/?gh_jid=8311246,Greenhouse,True,2027-01-02
+mongodb,Senior Solutions Architect (Real Time Analytics),New York City,https://www.mongodb.com/careers/job/?gh_jid=8413989,Greenhouse,True,2027-01-02
+mongodb,Senior Solutions Architect - (Real-Time Analytics Specialist),Great Britain; London,https://www.mongodb.com/careers/job/?gh_jid=8438421,Greenhouse,True,2027-01-02
+mongodb,Site Reliability Engineer 3,New York City,https://www.mongodb.com/careers/job/?gh_jid=7821316,Greenhouse,True,2027-01-02
+mongodb,"Software Engineer 2, Atlas Growth Partner Integrations",New York City,https://www.mongodb.com/careers/job/?gh_jid=8383896,Greenhouse,True,2027-01-02
+mongodb,"Software Engineer 3, Atlas Agent Engine",New York City,https://www.mongodb.com/careers/job/?gh_jid=8366703,Greenhouse,True,2027-01-02
+mongodb,"Software Engineer 3, Atlas Clusters Platform",New York City,https://www.mongodb.com/careers/job/?gh_jid=8089859,Greenhouse,True,2027-01-02
+mongodb,"Software Engineer 3, Atlas Clusters Platform",New York City,https://www.mongodb.com/careers/job/?gh_jid=8351199,Greenhouse,True,2027-01-02
+mongodb,"Software Engineer 3, Atlas Clusters Workload Management",New York City,https://www.mongodb.com/careers/job/?gh_jid=8367902,Greenhouse,True,2027-01-02
+mongodb,"Software Engineer 3, Billing Platform",New York City,https://www.mongodb.com/careers/job/?gh_jid=8435729,Greenhouse,True,2027-01-02
+mongodb,"Staff Site Reliability Engineer, Infrastructure Security",Austin; Boston; Chicago; Dallas; Denver; New York; San Francisco; Seattle; Washington DC,https://www.mongodb.com/careers/job/?gh_jid=6982487,Greenhouse,True,2027-01-02
+reddit,"Client Account Manager, Large Customer Sales (Media & Entertainment)","New York City, NY",https://job-boards.greenhouse.io/reddit/jobs/8443418,Greenhouse,True,2027-01-02
+reddit,"Client Account Manager, Large Customer Sales (Pharma)","Chicago, IL; New York City, NY; San Francisco, CA",https://job-boards.greenhouse.io/reddit/jobs/8465230,Greenhouse,True,2027-01-02
+reddit,"Client Account Manager, Large Customer Sales (Tech)","New York City, NY; San Francisco, CA",https://job-boards.greenhouse.io/reddit/jobs/8444258,Greenhouse,True,2027-01-02
+reddit,"Engineering Manager, Ads Product Catalogs",Remote - United Kingdom,https://job-boards.greenhouse.io/reddit/jobs/8330450,Greenhouse,True,2027-01-02
+reddit,"Senior Client Account Manager, App Dev Enterprise","New York City, NY",https://job-boards.greenhouse.io/reddit/jobs/8442276,Greenhouse,True,2027-01-02
+reddit,"Senior Client Account Manager, Large Customer Sales (Financial Services)","New York City, NY",https://job-boards.greenhouse.io/reddit/jobs/8411910,Greenhouse,True,2027-01-02
+reddit,"Senior Client Account Manager, Mid-Market (Goods - Shopping)","New York City, NY",https://job-boards.greenhouse.io/reddit/jobs/8351484,Greenhouse,True,2027-01-02
+reddit,"Senior Product Manager, GTM Automation","Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",https://job-boards.greenhouse.io/reddit/jobs/8415027,Greenhouse,True,2027-01-02
+reddit,"Staff Machine Learning Engineer, Ads Foundational Representations",Remote - United Kingdom,https://job-boards.greenhouse.io/reddit/jobs/8018513,Greenhouse,True,2027-01-02
+reddit,"Staff Machine Learning Engineer, Ads Foundational Representations","New York City, NY",https://job-boards.greenhouse.io/reddit/jobs/8382925,Greenhouse,True,2027-01-02
